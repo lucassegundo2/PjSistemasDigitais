@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Óculos para deficientes visuais com Arduino — Projeto de Sistemas Digitais</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1>Óculos para deficientes visuais com Arduino — Projeto de Sistemas Digitais</h1>
+      <p class="tagline">Sistema assistivo que sinaliza por áudio a direção segura para locomover — pensado para pessoas com deficiência visual.</p>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <section id="overview" class="card">
+      <h2>Visão geral</h2>
+      <p>Este projeto descreve um óculos equipado com sensores conectados a um Arduino. Quando um obstáculo é detectado em frente, à esquerda ou à direita, o sistema emite sinais sonoros distintos para orientar o usuário sobre a direção mais segura para se locomover.</p>
+    </section>
+
+    <section id="features" class="card grid">
+      <div>
+        <h2>Funcionalidades</h2>
+        <ul>
+          <li>Sinal sonoro direcional (esquerda / frente / direita).</li>
+          <li>Alertas por intensidade (mais próximo → mais urgente).</li>
+          <li>Baixo custo e fácil manutenção.</li>
+          <li>Construção modular: é possível trocar sensores e melhorar algoritmos.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="components" class="card">
+      <h2>Componentes</h2>
+      <ul>
+        <li>Arduino Nano</li>
+        <li>Sensor ultrassônico ou sensor LIDAR pequeno</li>
+        <li>Fios, protoboard, fita/encaixe para armação dos óculos</li>
+      </ul>
+    </section>
+
+    <section id="how-it-works" class="card">
+      <h2>Como funciona (fluxo)</h2>
+      <ol>
+        <li>Sensores medem distância à esquerda, centro e direita.</li>
+        <li>Arduino avalia: se centro ocupado, procurar lado com maior distância livre.</li>
+        <li>Emitir sinal sonoro diferente por lado; intensidade/ritmo varia com proximidade.</li>
+        <li>Usuário interpreta o som e ajusta sua trajetória.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
